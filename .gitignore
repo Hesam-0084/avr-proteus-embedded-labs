@@ -1,0 +1,19 @@
+*.workspace
+*.pdsbak
+Project Backups/
+Debug/
+Release/
+*.cof
+*.obj
+*.hex
+*.eep
+*.lst
+*.map
+*.sym*
+*.str*
+*.c~
+*.prj~
+*.rar
+*.zip
+.DS_Store
+Thumbs.db
